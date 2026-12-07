@@ -55,11 +55,7 @@ The interactive report contains five pages:
 - How frequently are orders delivered late?
 - How satisfied are customers with their purchases?
 
-## Project Structure
-- 01_SQL_Queries – SQL scripts
-- 02_PowerBI_Dashboard – Power BI report
-- 03_Dashboard_Screenshots – Dashboard previews
-- 04_Documentation – Project documentation
+
 
 ## Business Insights
 Insights and recommendations are based on the results obtained from the SQL queries and Power BI dashboard.
