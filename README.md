@@ -12,7 +12,7 @@ The objective is to understand sales performance, customer behaviour, product pe
 - SQL
 - Power BI
 - DAX
-- Microsoft Excel (if used for preparation)
+- Microsoft Excel 
 
 ## Dataset
 Brazilian E-Commerce Public Dataset by Olist.
